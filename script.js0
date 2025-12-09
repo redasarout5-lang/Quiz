@@ -1,0 +1,46 @@
+
+
+let questions = ["qui est le roi des animaux", "quel est l'animal le plus rapide"]
+let reponse = ["lion", "guepard"];
+
+
+for (let i = 0; i < questions.length; i++) {
+    let reponseUtilisateur = prompt(questions[i]);
+    if (reponseUtilisateur === reponse[i]) {
+        alert("bravo");
+    } else {
+        alert("Loupé!");
+    }
+}
+let text = `Au cœur d’une vaste région vallonnée se trouvait autrefois un château réputé pour sa beauté et ses jardins fleuris. Les habitants des villages voisins racontaient que ce château avait été construit plusieurs siècles auparavant par un seigneur passionné d’architecture. Chaque année, de nombreux voyageurs faisaient le déplacement pour admirer ce château, qui dominait la vallée depuis son promontoire rocheux. Au fil du temps, le château avait subi quelques transformations : une partie des remparts s’était effondrée, et une aile du château avait été reconstruite dans un style différent. Malgré cela, l’édifice conservait son charme original. Les historiens affirmaient même que sous le château, un réseau de tunnels secrets reliait autrefois différentes parties du domaine. Une légende prétendait également que le fantôme d’un ancien gardien hantait le château pendant les nuits de pleine lune. Certains voyageurs juraient avoir entendu des bruits étranges provenant du château, tandis que d’autres affirmaient avoir vu des lumières vaciller près des anciennes tours.Aujourd’hui encore, les guides touristiques incluent le château dans leurs parcours, et des centaines de visiteurs se pressent chaque été pour découvrir l’histoire fascinante de ce château et observer les paysages grandioses qui l’entourent.`
+
+
+// on coupe le text //
+
+let Tableau = text.split(" ")
+//pour chacun des mot du tableau je vais boucler dessus
+let compteur = 0
+Tableau.forEach(mot => {
+    // si le mot est chateau j'ajoute 1 a mon compteur de mot
+    if (mot === "château") {
+        //j'ajoute 1 au compteur
+        compteur++
+    }
+});
+
+console.log(compteur)
+
+
+
+// meme exo compter le mot "des"
+
+let nvTableau = text.split(" ")
+//pour chacun des mot du tableau je vais boucler dessus
+let nvcompteur = 0
+Tableau.forEach(mot => {
+    // si le mot est chateau j'ajoute 1 a mon compteur de mot
+    if (mot === "des") {
+        //j'ajoute 1 au compteur
+        compteur++
+    }
+});
