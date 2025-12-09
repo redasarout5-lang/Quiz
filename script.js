@@ -199,7 +199,41 @@ let eleves = [
 ]
 
 
-eleves.forEach(eleve => {
+
+
+
+let recettes = [
+  {
+    nom: "poulet rôti au thym et à l'ail",
+    difficulte: "Facile",
+    tempPreparation: "15 min",
+    tempCuisson: "1h 15 min",
+    nbrPortions: 6,
+    ingredients: ["huile d'olive","beurre fondu","feuilles de thym","sel","poivre","ail"]
+  },
+  {
+    nom: "spaghetti à la bolognaise",
+    difficulte: "Moyenne",
+    tempPreparation: "20 min",
+    tempCuisson: "40 min",
+    nbrPortions: 4,
+    ingredients: ["spaghetti","viande hachée","oignon","carotte","tomate concassée","ail","huile d'olive","sel","poivre"]
+  },
+  {
+    nom: "salade César",
+    difficulte: "Facile",
+    tempPreparation: "15 min",
+    tempCuisson: "0 min",
+    nbrPortions: 2,
+    ingredients: ["laitue romaine","croûtons","parmesan râpé","filet de poulet","sauce César","sel","poivre"]
+  }
+];
+
+
+
+
+/*eleves.forEach(eleve => {
+
  document.getElementById("section1").innerHTML+= 
  `
 
@@ -212,3 +246,38 @@ eleves.forEach(eleve => {
     `
 });
  
+
+recettes.forEach(recettes => {
+ document.getElementById("section2").innerHTML+= 
+ `
+
+ <div class="card">
+ <h1> ${recettes.nom}</h1>
+    <h2> ${recettes.difficulte}</h2>
+    <p> ${recettes.tempCuisson}</p>   
+    <p> ${recettes.nbrPortions}</p>
+    </div>
+    `
+});
+
+recettes.forEach(recettes => {
+    
+    let liste=""
+    recettes.ingredients.forEach(ingredients => {
+        
+    
+    liste+=`<li>${ingredients}</li>`
+  
+  });
+  `
+  <ul>
+  ${liste}
+  </ul>
+  `
+});*/
+
+function ajouteUnediv(){
+    document.getElementById("generateurSection").innerHTML+="<div class=`carre`>"
+
+}
+document.getElementById("generateur").addEventListener("click",ajouteUnediv)
